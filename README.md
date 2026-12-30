@@ -1,6 +1,6 @@
 <!-- Header Wave Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f2952,100:1a4b9c&height=200&section=header&text=Maasoume%20Mahieddine%20Rahal&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Data%20Analytics%20%C2%B7%20Mobile%20Dev%20%C2%B7%20Game%20Dev&descAlignY=60&descSize=16" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7dd3fc,50:38bdf8,100:0ea5e9&height=200&section=header&text=Maasoume%20Mahieddine%20Rahal&fontSize=38&fontColor=0d1117&fontAlignY=38&desc=Data%20Analytics%20%C2%B7%20Mobile%20Dev%20%C2%B7%20Game%20Dev&descAlignY=60&descSize=16" width="100%" alt="Header Banner" />
 </div>
 
 <br/>
@@ -20,6 +20,8 @@
 <h4 align="center">Languages</h4>
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
   <img src="https://img.shields.io/badge/GDScript-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" alt="GDScript" />
 </p>
@@ -70,15 +72,20 @@
 
 <br/>
 
-<!-- GitHub Streak Stats -->
+<!-- My GitHub Stats -->
 <h2 align="center">My GitHub</h2>
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=false&background=0d1117&border=1f2937&ring=0ea5e9&fire=0ea5e9&currStreakLabel=0ea5e9" alt="GitHub Streak" />
-</p>
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=00000000&title_color=7ce3c1&icon_color=79c0ff&text_color=ffffff&ring_color=7ce3c1" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&bg_color=00000000&title_color=7ce3c1&text_color=ffffff" alt="Most Used Languages" />
+</div>
+<br/>
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=YOUR_GITHUB_USERNAME&hide_border=true&background=00000000&ring=7ce3c1&fire=79c0ff&currStreakLabel=7ce3c1&sideLabels=79c0ff&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="GitHub Streak" />
+</div>
 
 <br/>
 
 <!-- Footer Wave Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f2952,100:1a4b9c&height=100&section=footer" width="100%" alt="Footer Wave" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7dd3fc,50:38bdf8,100:0ea5e9&height=100&section=footer" width="100%" alt="Footer Wave" />
 </div>
