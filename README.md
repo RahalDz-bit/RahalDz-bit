@@ -51,9 +51,9 @@
 
 | Project | Domain | Summary |
 | :--- | :--- | :--- |
-| **Project Name 1** *(uploading soon)* | Data Analysis | Data cleaning and exploratory analysis pipeline built with `Pandas` and `NumPy`. |
-| **Project Name 2** *(uploading soon)* | Mobile App | Cross-platform mobile application built with `Flutter` and `Firebase`. |
-| **Project Name 3** *(uploading soon)* | Game Dev | 2D game prototype developed using `Godot` / `Pygame`. |
+| **Messy Customer Data Cleaning** | Data Analysis | Cleaning and preprocessing messy customer datasets using `Pandas` and `NumPy`. |
+| **Flutter Firebase Chat App** | Mobile App | Real-time cross-platform messaging app built with `Flutter` and `Firebase`. |
+| **Underworld** | Game Dev | 2D pixel art platformer game developed with `Godot` / `Pygame`. |
 
 <br/>
 
